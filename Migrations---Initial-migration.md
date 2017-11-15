@@ -43,3 +43,9 @@ Basically, you'll have to remove this block of code :
 ```
 
 That's the only known problem that may arrise when creating a *successfull* migrations. MOre will be put here if more are known.
+
+***
+
+## Sources
+
+[Generating migrations from an existing database](https://book.cakephp.org/3.0/en/migrations.html#generating-migrations-from-an-existing-database)
