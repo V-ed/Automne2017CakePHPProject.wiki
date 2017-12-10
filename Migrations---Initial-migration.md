@@ -44,9 +44,11 @@ Basically, you'll have to remove this block of code :
 )
 ```
 
-That's the only known problem that may arrise when **creating** a *successfull* migrations. More will be put here if more are known.
+---
 
-***
+That's the only known problem that may arrise when **creating** a *successfull* migration. More will be put here if more are known.
+
+---
 
 ## Sources
 
