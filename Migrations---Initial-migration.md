@@ -16,6 +16,8 @@ Or... *is it?*
 
 ## Check for problems that may arrises
 
+### 1 :
+
 For some reason, the migration tool adds two indexes when a table contains a `Unique` index.
 You'll have to open the migration and remove the block that adds the second index.
 Example of code generated automagically :
@@ -42,7 +44,7 @@ Basically, you'll have to remove this block of code :
 )
 ```
 
-That's the only known problem that may arrise when creating a *successfull* migrations. MOre will be put here if more are known.
+That's the only known problem that may arrise when **creating** a *successfull* migrations. More will be put here if more are known.
 
 ***
 
